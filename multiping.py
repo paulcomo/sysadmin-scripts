@@ -16,10 +16,7 @@ Examples:
   ./multiping.py server01 printer01 10.0.0.5
   ./multiping.py --file hosts.txt --interval 2
 
-Note:
-  The ping command differs slightly across operating systems. The defaults here
-  work on many Linux/macOS systems, and the timeout/count options can be changed
-  with flags if needed.
+Note: macOS/Linux only.
 """
 
 from __future__ import annotations
